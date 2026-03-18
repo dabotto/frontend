@@ -1,0 +1,46 @@
+name: Update Pool Market
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pool-market
+  cancel-in-progress: false
+
+jobs:
+  scan-networks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Open CI output branch
+        run: bash .github/scripts/open-ci-output.sh
+      - name: Restore scanner dependencies
+        run: npm ci --prefix tools/pool-market --ignore-scripts --no-audit
+      - name: Refresh Pool Health and Pool Comparison when due
+        id: scan
+        continue-on-error: true
+        shell: bash
+        env:
+          CHAIN_RPC_URLS: ${{ secrets.CHAIN_RPC_URLS }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          flags=(--both)
+          if [ "$EVENT_NAME" = workflow_dispatch ]; then flags+=(--force); fi
+          node tools/pool-market/scan.js "$CI_OUTPUT_TARGET" "${flags[@]}"
+      - name: Publish network snapshots and checkpoints
+        run: bash .github/scripts/publish-ci-output.sh pool-market
+      - name: Report an incomplete execution error
+        if: steps.scan.outcome == 'failure'
+        run: |
+          echo 'Pool Market finished with errors. See the per-chain scan results above.'
+          exit 1

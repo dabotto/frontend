@@ -1,0 +1,64 @@
+name: Run keeper
+
+on:
+  schedule:
+    - cron: '2-57/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keeper-bot
+  cancel-in-progress: false
+
+jobs:
+  keeper:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Record keeper start time
+        run: echo "KEEPER_STARTED_AT=$(date -u +%FT%TZ)" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Open CI output branch
+        run: bash .github/scripts/open-ci-output.sh
+      - name: Restore keeper dependencies
+        id: dependencies
+        run: npm ci --prefix tools/pool-market --ignore-scripts --no-audit
+      - name: Read work and run keeper
+        id: keeper
+        continue-on-error: true
+        shell: bash
+        env:
+          CHAIN_RPC_URLS: ${{ secrets.CHAIN_RPC_URLS }}
+          KEEPER_PRIVATE_KEYS: ${{ secrets.KEEPER_PRIVATE_KEYS }}
+        run: |
+          set -euo pipefail
+          node tools/pool-market/keeper.js "$CI_OUTPUT_TARGET" "$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+      - name: Summarize keeper run for the frontend
+        if: always() && env.CI_OUTPUT_TARGET != ''
+        env:
+          KEEPER_OUTCOME: ${{ steps.keeper.outcome }}
+          KEEPER_DEPENDENCIES_OUTCOME: ${{ steps.dependencies.outcome }}
+        run: node tools/pool-market/keeper-report.js "$CI_OUTPUT_TARGET"
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.keeper.outcome != 'skipped' && env.CI_OUTPUT_TARGET != ''
+        with:
+          name: keeper-logs-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ env.CI_OUTPUT_TARGET }}/data/keeper/*/runs/${{ github.run_id }}-${{ github.run_attempt }}.jsonl
+            ${{ env.CI_OUTPUT_TARGET }}/data/keeper/*/state.json
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Publish keeper logs by chain
+        if: always() && env.CI_OUTPUT_TARGET != ''
+        run: bash .github/scripts/publish-ci-output.sh keeper
+      - name: Report keeper failure
+        if: steps.keeper.outcome == 'failure'
+        run: |
+          echo 'Keeper finished with errors. See the per-chain events above and the keeper log artifact.'
+          exit 1
