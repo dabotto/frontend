@@ -4,6 +4,54 @@
   "day": "2026-12-15",
   "transactions": [
     {
+      "hash": "0x7277e3f2509dd30e7dd4d47f852e6d22682d7618ce828f1b25205646be283534",
+      "runId": "self-hosted-2026-12-15T07:02:56.842Z",
+      "time": "2026-12-15T07:15:20.000Z",
+      "blockNumber": "70642725",
+      "blockHash": "0x42f870597005073aa986d0926c19bb8c27b3d7d170bdeb6ecf4c4349362ca0ab",
+      "transactionIndex": 19,
+      "method": "x7",
+      "status": "confirmed",
+      "gasUsed": "15568144",
+      "feeWei": "101195767779127",
+      "detail": "transactions/72/0x7277e3f2509dd30e7dd4d47f852e6d22682d7618ce828f1b25205646be283534.json",
+      "eventCount": 11,
+      "eventStatus": "available",
+      "poolChanges": 0,
+      "positionChanges": 1,
+      "inventoryChanges": 2,
+      "diagnostics": {
+        "markets": [
+          "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
+          "0x42609aa1e58c5dd7e5a012dc74118fff975f0eac",
+          "0xf5fcb9cdafce67d50afef298f88e709d2b946ba6",
+          "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec"
+        ],
+        "tokens": [
+          "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "0xb2000000000000000000002d0ba3164cc74f58b7",
+          "0xb20000000000000000000078ee7ce2fe4908108c",
+          "0xb200000000000000000000c2e324d24d7eecd1fb",
+          "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
+        ],
+        "events": {
+          "PoolSynced": "3",
+          "InventoryBalanceChanged": "5",
+          "PoolSwap": "2",
+          "PoolWorkDeferred": "1"
+        },
+        "fees": {
+          "0xf5fcb9cdafce67d50afef298f88e709d2b946ba6/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "1"
+        },
+        "marketReasons": {},
+        "rotations": {},
+        "deferred": {
+          "deposit/reference-unavailable": "1"
+        },
+        "seasonAccounts": {}
+      }
+    },
+    {
       "hash": "0x82e15371d7e45bcfbdc08c8b97ba1bd1f680a93bfff7835e526c5522840c1fe9",
       "runId": "self-hosted-2026-12-15T07:02:56.842Z",
       "time": "2026-12-15T07:12:55.000Z",
@@ -302,15 +350,16 @@
     }
   ],
   "totals": {
-    "transactions": 5,
-    "withDiagnostics": 5,
-    "gasUsed": "63876809",
-    "feeWei": "415774124194994",
+    "transactions": 6,
+    "withDiagnostics": 6,
+    "gasUsed": "79444953",
+    "feeWei": "516969891974121",
     "reverted": 0,
     "events": {
-      "PoolSynced": "23",
-      "PoolSwap": "5",
-      "InventoryBalanceChanged": "23",
+      "PoolSynced": "26",
+      "InventoryBalanceChanged": "28",
+      "PoolSwap": "7",
+      "PoolWorkDeferred": "1",
       "MarketStateChanged": "12",
       "MarketRegistered": "4",
       "PoolRotation": "8",
@@ -320,6 +369,7 @@
       "RewardClaimed": "1"
     },
     "fees": {
+      "0xf5fcb9cdafce67d50afef298f88e709d2b946ba6/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "1",
       "0x4a7af46bc8abc00048c6c7920a1488daf568366c/0x4200000000000000000000000000000000000006": "100969199938",
       "0x4a7af46bc8abc00048c6c7920a1488daf568366c/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "465",
       "0x42609aa1e58c5dd7e5a012dc74118fff975f0eac/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "259",
@@ -358,7 +408,9 @@
       "funded": "2",
       "no-candidate": "6"
     },
-    "deferred": {},
+    "deferred": {
+      "deposit/reference-unavailable": "1"
+    },
     "seasonAccounts": {
       "1797318486": "1"
     }
