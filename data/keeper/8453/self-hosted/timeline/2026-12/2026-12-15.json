@@ -4,6 +4,50 @@
   "day": "2026-12-15",
   "transactions": [
     {
+      "hash": "0x1e49c190eb6500e5de193e802d46769764201a3b2eddaac9d1c35cfeb8364e72",
+      "runId": "self-hosted-2026-12-15T07:55:10.007Z",
+      "time": "2026-12-15T11:03:33.000Z",
+      "blockNumber": "70711191",
+      "blockHash": "0x055d18b4ab592fd869dd3714ee44d44258667aefeaeebab3da898103c239c149",
+      "transactionIndex": 5,
+      "method": "x7",
+      "status": "confirmed",
+      "gasUsed": "3147058",
+      "feeWei": "20457474398127",
+      "detail": "transactions/1e/0x1e49c190eb6500e5de193e802d46769764201a3b2eddaac9d1c35cfeb8364e72.json",
+      "eventCount": 5,
+      "eventStatus": "available",
+      "poolChanges": 1,
+      "positionChanges": 1,
+      "inventoryChanges": 2,
+      "diagnostics": {
+        "markets": [
+          "0xf5fcb9cdafce67d50afef298f88e709d2b946ba6"
+        ],
+        "tokens": [
+          "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "0xb200000000000000000000c2e324d24d7eecd1fb"
+        ],
+        "events": {
+          "MarketStateChanged": "1",
+          "InventoryBalanceChanged": "2",
+          "PoolSynced": "1",
+          "PoolRotation": "1"
+        },
+        "fees": {
+          "0xf5fcb9cdafce67d50afef298f88e709d2b946ba6/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "28"
+        },
+        "marketReasons": {
+          "below-minimum": "1"
+        },
+        "rotations": {
+          "no-candidate": "1"
+        },
+        "deferred": {},
+        "seasonAccounts": {}
+      }
+    },
+    {
       "hash": "0xb61334125ba4738a8a8f8688c15ed679fc27d4b553a31c85b57d3573cff4c536",
       "runId": "self-hosted-2026-12-15T07:55:10.007Z",
       "time": "2026-12-15T11:01:08.000Z",
@@ -3286,18 +3330,18 @@
     }
   ],
   "totals": {
-    "transactions": 93,
-    "withDiagnostics": 93,
-    "gasUsed": "442272747",
-    "feeWei": "2878032620502496",
+    "transactions": 94,
+    "withDiagnostics": 94,
+    "gasUsed": "445419805",
+    "feeWei": "2898490094900623",
     "reverted": 0,
     "events": {
-      "PoolSynced": "96",
-      "InventoryBalanceChanged": "83",
+      "MarketStateChanged": "17",
+      "InventoryBalanceChanged": "85",
+      "PoolSynced": "97",
+      "PoolRotation": "11",
       "PoolSwap": "34",
       "PoolWorkDeferred": "14",
-      "MarketStateChanged": "16",
-      "PoolRotation": "10",
       "FeesConverted": "14",
       "SeasonStarted": "4",
       "SeasonAccountsSynced": "4",
@@ -3305,7 +3349,7 @@
       "RewardClaimed": "1"
     },
     "fees": {
-      "0xf5fcb9cdafce67d50afef298f88e709d2b946ba6/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "128",
+      "0xf5fcb9cdafce67d50afef298f88e709d2b946ba6/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "156",
       "0xf5fcb9cdafce67d50afef298f88e709d2b946ba6/0xb200000000000000000000c2e324d24d7eecd1fb": "92",
       "0x42609aa1e58c5dd7e5a012dc74118fff975f0eac/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "41252",
       "0x42609aa1e58c5dd7e5a012dc74118fff975f0eac/0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "58",
@@ -3337,13 +3381,13 @@
       "0xb94b22332abf5f89877a14cc88f2abc48c34b3df/0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "72"
     },
     "marketReasons": {
-      "below-minimum": "6",
+      "below-minimum": "7",
       "eligible": "6",
       "rank-displaced": "3",
       "factory-absent": "1"
     },
     "rotations": {
-      "no-candidate": "8",
+      "no-candidate": "9",
       "funded": "2"
     },
     "deferred": {
