@@ -4,6 +4,51 @@
   "day": "2026-12-15",
   "transactions": [
     {
+      "hash": "0xb55a5f2eda0f6e1f8fba5917d86a413e1594605db9fed3317a0e47e5020b6f1e",
+      "runId": "self-hosted-2026-12-15T07:55:10.007Z",
+      "time": "2026-12-15T08:53:20.000Z",
+      "blockNumber": "70672124",
+      "blockHash": "0x73e14eafb59b7b116d3cecd21f274ffbca4c91f46de5ebe81a7d88fc44ef279a",
+      "transactionIndex": 18,
+      "method": "x7",
+      "status": "confirmed",
+      "gasUsed": "8969198",
+      "feeWei": "58302087913132",
+      "detail": "transactions/b5/0xb55a5f2eda0f6e1f8fba5917d86a413e1594605db9fed3317a0e47e5020b6f1e.json",
+      "eventCount": 5,
+      "eventStatus": "available",
+      "poolChanges": 1,
+      "positionChanges": 1,
+      "inventoryChanges": 2,
+      "diagnostics": {
+        "markets": [
+          "0x2740c0faab738f6e346e545fde02aef9b1a01ee7"
+        ],
+        "tokens": [
+          "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "0xb200000000000000000000ab99cfa739e253872b"
+        ],
+        "events": {
+          "MarketStateChanged": "1",
+          "InventoryBalanceChanged": "2",
+          "PoolSynced": "1",
+          "PoolRotation": "1"
+        },
+        "fees": {
+          "0x2740c0faab738f6e346e545fde02aef9b1a01ee7/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "353",
+          "0x2740c0faab738f6e346e545fde02aef9b1a01ee7/0xb200000000000000000000ab99cfa739e253872b": "172"
+        },
+        "marketReasons": {
+          "below-minimum": "1"
+        },
+        "rotations": {
+          "no-candidate": "1"
+        },
+        "deferred": {},
+        "seasonAccounts": {}
+      }
+    },
+    {
       "hash": "0xa7cc444cd680e2f627ea536c9a165e48a52fa8d3f5251bde39a343cf755812f8",
       "runId": "self-hosted-2026-12-15T07:55:10.007Z",
       "time": "2026-12-15T08:50:55.000Z",
@@ -1478,25 +1523,27 @@
     }
   ],
   "totals": {
-    "transactions": 39,
-    "withDiagnostics": 39,
-    "gasUsed": "227756619",
-    "feeWei": "1482818722864961",
+    "transactions": 40,
+    "withDiagnostics": 40,
+    "gasUsed": "236725817",
+    "feeWei": "1541120810778093",
     "reverted": 0,
     "events": {
-      "InventoryBalanceChanged": "59",
+      "MarketStateChanged": "14",
+      "InventoryBalanceChanged": "61",
+      "PoolSynced": "54",
+      "PoolRotation": "9",
       "PoolSwap": "24",
-      "PoolSynced": "53",
       "PoolWorkDeferred": "7",
-      "MarketStateChanged": "13",
       "SeasonStarted": "2",
       "SeasonAccountsSynced": "2",
       "MarketRegistered": "4",
-      "PoolRotation": "8",
       "FeesConverted": "7",
       "RewardClaimed": "1"
     },
     "fees": {
+      "0x2740c0faab738f6e346e545fde02aef9b1a01ee7/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "28972",
+      "0x2740c0faab738f6e346e545fde02aef9b1a01ee7/0xb200000000000000000000ab99cfa739e253872b": "7502",
       "0xf5fcb9cdafce67d50afef298f88e709d2b946ba6/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "17",
       "0xf5fcb9cdafce67d50afef298f88e709d2b946ba6/0xb200000000000000000000c2e324d24d7eecd1fb": "1",
       "0x42609aa1e58c5dd7e5a012dc74118fff975f0eac/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "7859",
@@ -1509,8 +1556,6 @@
       "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3/0xb2000000000000000000002d0ba3164cc74f58b7": "876131",
       "0xd072410fa13d242e1d53721bcf7af02e3455dc96/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "1888732",
       "0xd072410fa13d242e1d53721bcf7af02e3455dc96/0xb2000000000000000000008bc8786b856e61707c": "284561",
-      "0x2740c0faab738f6e346e545fde02aef9b1a01ee7/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "28619",
-      "0x2740c0faab738f6e346e545fde02aef9b1a01ee7/0xb200000000000000000000ab99cfa739e253872b": "7330",
       "0x7a33000372f3f028f074182ccb9d16cbeefbf920/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "42894",
       "0x7a33000372f3f028f074182ccb9d16cbeefbf920/0xb2000000000000000000001e800a7f5189430cd0": "11265",
       "0x2836e062a3fe75943a7f4a552e2365b98e414e75/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "811",
@@ -1529,14 +1574,14 @@
       "0xb94b22332abf5f89877a14cc88f2abc48c34b3df/0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "72"
     },
     "marketReasons": {
+      "below-minimum": "5",
       "eligible": "5",
-      "below-minimum": "4",
       "rank-displaced": "3",
       "factory-absent": "1"
     },
     "rotations": {
-      "funded": "2",
-      "no-candidate": "6"
+      "no-candidate": "7",
+      "funded": "2"
     },
     "deferred": {
       "deposit/unknown": "1",
