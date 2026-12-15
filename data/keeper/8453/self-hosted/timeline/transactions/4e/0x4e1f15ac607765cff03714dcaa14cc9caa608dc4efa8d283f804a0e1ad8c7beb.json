@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "chainId": 8453,
+  "transaction": {
+    "hash": "0x4e1f15ac607765cff03714dcaa14cc9caa608dc4efa8d283f804a0e1ad8c7beb",
+    "runId": "self-hosted-2026-12-15T23:03:03.238Z",
+    "time": "2026-12-15T23:18:24.000Z",
+    "blockNumber": "70931645",
+    "blockHash": "0xbd89748764949cd2f43fad26a0bcf0d142129091ed6a76a1916606967b61d6d4",
+    "transactionIndex": 25,
+    "method": "x7",
+    "status": "confirmed",
+    "gasUsed": "3512405",
+    "feeWei": "22834254889893",
+    "detail": "transactions/4e/0x4e1f15ac607765cff03714dcaa14cc9caa608dc4efa8d283f804a0e1ad8c7beb.json",
+    "eventCount": 2,
+    "eventStatus": "available",
+    "poolChanges": 0,
+    "positionChanges": 0,
+    "inventoryChanges": 0,
+    "diagnostics": {
+      "markets": [
+        "0x42609aa1e58c5dd7e5a012dc74118fff975f0eac",
+        "0x7a33000372f3f028f074182ccb9d16cbeefbf920"
+      ],
+      "tokens": [
+        "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "0xb2000000000000000000001e800a7f5189430cd0",
+        "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
+      ],
+      "events": {
+        "PoolWorkDeferred": "1",
+        "PoolSynced": "1"
+      },
+      "fees": {
+        "0x7a33000372f3f028f074182ccb9d16cbeefbf920/0xb2000000000000000000001e800a7f5189430cd0": "5"
+      },
+      "marketReasons": {},
+      "rotations": {},
+      "deferred": {
+        "deposit/outside-price-band": "1"
+      },
+      "seasonAccounts": {}
+    }
+  },
+  "receipt": {
+    "from": "0x6d494ec741b1b32ff5b91d8f3d1f9cf5244ce36c",
+    "to": "0x424fedb12512ce4fa0840d52fa950ef576a5057c",
+    "gasUsed": "3512405",
+    "effectiveGasPrice": "6500778",
+    "l1Fee": "889738803",
+    "fee": "22834254889893",
+    "l1GasUsed": "1982",
+    "l1GasPrice": "77878339"
+  },
+  "work": {
+    "submitted": 2,
+    "deferred": 0
+  },
+  "events": [
+    {
+      "name": "PoolWorkDeferred",
+      "address": "0xea422a5034458acf9796025e366b057617143307",
+      "logIndex": 13,
+      "market": "0x42609aA1E58C5dD7E5a012DC74118fFf975F0Eac",
+      "operation": "deposit",
+      "guard": "outside-price-band",
+      "minimum": "0",
+      "observed": "0"
+    },
+    {
+      "name": "PoolSynced",
+      "address": "0xea422a5034458acf9796025e366b057617143307",
+      "logIndex": 17,
+      "market": "0x7A33000372f3F028f074182CCb9d16cBEEfBF920",
+      "action": "harvest",
+      "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "token1": "0xb2000000000000000000001e800a7f5189430cD0",
+      "sqrtPriceX96": "41399500345429813721854640128",
+      "paid0": "0",
+      "paid1": "5",
+      "amount0": "0",
+      "amount1": "0"
+    }
+  ],
+  "tokenTransfers": [
+    {
+      "token": "0xb2000000000000000000001e800a7f5189430cd0",
+      "from": "0x7a33000372f3f028f074182ccb9d16cbeefbf920",
+      "to": "0x424fedb12512ce4fa0840d52fa950ef576a5057c",
+      "amount": "5",
+      "logIndex": 15
+    }
+  ],
+  "inventory": {
+    "scope": "transaction",
+    "changes": []
+  },
+  "eventStatus": "available",
+  "state": {
+    "scope": "block-boundary",
+    "before": {
+      "blockNumber": "70931644",
+      "blockHash": "0xe9edb0ed3ac7728b34c1f53e72fbd7c436eacc9aac7b69dfc6522907e4183c1b",
+      "treasury": "0xea422a5034458acf9796025e366b057617143307"
+    },
+    "after": {
+      "blockNumber": "70931645",
+      "blockHash": "0xbd89748764949cd2f43fad26a0bcf0d142129091ed6a76a1916606967b61d6d4",
+      "treasury": "0xea422a5034458acf9796025e366b057617143307"
+    },
+    "pools": {
+      "status": "available",
+      "changes": []
+    },
+    "positions": {
+      "status": "available",
+      "changes": []
+    },
+    "markets": {
+      "status": "available",
+      "changes": [],
+      "unavailable": []
+    },
+    "tokenBalances": {
+      "status": "available",
+      "changes": [
+        {
+          "key": "0xb2000000000000000000001e800a7f5189430cd0/0x424fedb12512ce4fa0840d52fa950ef576a5057c",
+          "before": "1587",
+          "after": "1592"
+        }
+      ],
+      "unavailable": []
+    }
+  }
+}
