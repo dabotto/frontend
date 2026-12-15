@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "chainId": 8453,
+  "transaction": {
+    "hash": "0xff8d28c43ff018376c7ff385af8de68d890a7e1a16f4733dd7fc0211ba8ebda9",
+    "runId": "self-hosted-2026-12-15T07:55:10.007Z",
+    "time": "2026-12-15T14:11:53.000Z",
+    "blockNumber": "70767691",
+    "blockHash": "0x7c77c2ed2cdaba97bdbb9deb4548736dd8b2e3e74b18cf65343831d9abb173da",
+    "transactionIndex": 8,
+    "method": "x7",
+    "status": "confirmed",
+    "gasUsed": "2631904",
+    "feeWei": "17353486761015",
+    "detail": "transactions/ff/0xff8d28c43ff018376c7ff385af8de68d890a7e1a16f4733dd7fc0211ba8ebda9.json",
+    "eventCount": 2,
+    "eventStatus": "available",
+    "poolChanges": 1,
+    "positionChanges": 0,
+    "inventoryChanges": 0,
+    "diagnostics": {
+      "markets": [
+        "0x138cb591c4a7d854d796e1906af8228d84cb7642"
+      ],
+      "tokens": [
+        "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "0xb2000000000000000000000d8ce462e99ee7a47b"
+      ],
+      "events": {
+        "MarketStateChanged": "1",
+        "PoolRotation": "1"
+      },
+      "fees": {},
+      "marketReasons": {
+        "below-minimum": "1"
+      },
+      "rotations": {
+        "no-candidate": "1"
+      },
+      "deferred": {},
+      "seasonAccounts": {}
+    }
+  },
+  "receipt": {
+    "from": "0x6d494ec741b1b32ff5b91d8f3d1f9cf5244ce36c",
+    "to": "0x424fedb12512ce4fa0840d52fa950ef576a5057c",
+    "gasUsed": "2631904",
+    "effectiveGasPrice": "6581022",
+    "l1Fee": "32868635127",
+    "fee": "17353486761015",
+    "l1GasUsed": "2115",
+    "l1GasPrice": "2452163494"
+  },
+  "work": {
+    "submitted": 3,
+    "deferred": 0
+  },
+  "events": [
+    {
+      "name": "MarketStateChanged",
+      "address": "0xea422a5034458acf9796025e366b057617143307",
+      "logIndex": 5,
+      "market": "0x138Cb591C4A7D854D796E1906af8228d84CB7642",
+      "previousState": "eligible",
+      "state": "exiting",
+      "reason": "below-minimum",
+      "tvl": "325677066792424903938026",
+      "minimumTVL": "340000000000000000000000"
+    },
+    {
+      "name": "PoolRotation",
+      "address": "0xea422a5034458acf9796025e366b057617143307",
+      "logIndex": 6,
+      "market": "0x138Cb591C4A7D854D796E1906af8228d84CB7642",
+      "replacement": "0x0000000000000000000000000000000000000000",
+      "token": "0xB2000000000000000000000d8Ce462E99ee7A47B",
+      "closed": false,
+      "outcome": "no-candidate"
+    }
+  ],
+  "tokenTransfers": [],
+  "inventory": {
+    "scope": "transaction",
+    "changes": []
+  },
+  "eventStatus": "available",
+  "state": {
+    "scope": "block-boundary",
+    "before": {
+      "blockNumber": "70767690",
+      "blockHash": "0xbebe9e1e8d1974163d02e9365d6379cce63f8a86f7eaa573ee04f9025bb9a365",
+      "treasury": "0xea422a5034458acf9796025e366b057617143307"
+    },
+    "after": {
+      "blockNumber": "70767691",
+      "blockHash": "0x7c77c2ed2cdaba97bdbb9deb4548736dd8b2e3e74b18cf65343831d9abb173da",
+      "treasury": "0xea422a5034458acf9796025e366b057617143307"
+    },
+    "pools": {
+      "status": "available",
+      "changes": [
+        {
+          "key": "0x138cb591c4a7d854d796e1906af8228d84cb7642",
+          "before": {
+            "index": 2,
+            "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "token1": "0xb2000000000000000000000d8ce462e99ee7a47b"
+          },
+          "after": null
+        }
+      ]
+    },
+    "positions": {
+      "status": "available",
+      "changes": []
+    },
+    "markets": {
+      "status": "available",
+      "changes": [
+        {
+          "key": "0x138cb591c4a7d854d796e1906af8228d84cb7642",
+          "before": {
+            "state": "eligible",
+            "referenceMarket": "0x0000000000000000000000000000000000000000",
+            "checkedAt": "1797342026",
+            "poolBalanceStablecoin": "356875773633780140040087"
+          },
+          "after": null
+        }
+      ],
+      "unavailable": []
+    },
+    "tokenBalances": {
+      "status": "available",
+      "changes": [],
+      "unavailable": []
+    }
+  }
+}
