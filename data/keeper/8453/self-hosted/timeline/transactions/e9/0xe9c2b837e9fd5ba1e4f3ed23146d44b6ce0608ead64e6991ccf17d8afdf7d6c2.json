@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "chainId": 8453,
+  "transaction": {
+    "hash": "0xe9c2b837e9fd5ba1e4f3ed23146d44b6ce0608ead64e6991ccf17d8afdf7d6c2",
+    "runId": "self-hosted-2026-12-15T07:55:10.007Z",
+    "time": "2026-12-15T08:09:56.000Z",
+    "blockNumber": "70659104",
+    "blockHash": "0x1471ddde1d1d762207e28562ac4117e4cfb47c9c331e9eb71ffee09648aafdab",
+    "transactionIndex": 12,
+    "method": "x7",
+    "status": "confirmed",
+    "gasUsed": "4588921",
+    "feeWei": "29828964449569",
+    "detail": "transactions/e9/0xe9c2b837e9fd5ba1e4f3ed23146d44b6ce0608ead64e6991ccf17d8afdf7d6c2.json",
+    "eventCount": 3,
+    "eventStatus": "available",
+    "poolChanges": 0,
+    "positionChanges": 0,
+    "inventoryChanges": 0,
+    "diagnostics": {
+      "markets": [
+        "0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef"
+      ],
+      "tokens": [
+        "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
+      ],
+      "events": {
+        "MarketStateChanged": "1",
+        "SeasonStarted": "1",
+        "SeasonAccountsSynced": "1"
+      },
+      "fees": {},
+      "marketReasons": {
+        "eligible": "1"
+      },
+      "rotations": {},
+      "deferred": {},
+      "seasonAccounts": {
+        "1797322196": "1"
+      }
+    }
+  },
+  "receipt": {
+    "from": "0x6d494ec741b1b32ff5b91d8f3d1f9cf5244ce36c",
+    "to": "0x424fedb12512ce4fa0840d52fa950ef576a5057c",
+    "gasUsed": "4588921",
+    "effectiveGasPrice": "6500000",
+    "l1Fee": "977949569",
+    "fee": "29828964449569",
+    "l1GasUsed": "1915",
+    "l1GasPrice": "79874468"
+  },
+  "work": {
+    "submitted": 3,
+    "deferred": 0
+  },
+  "events": [
+    {
+      "name": "MarketStateChanged",
+      "address": "0xea422a5034458acf9796025e366b057617143307",
+      "logIndex": 77,
+      "market": "0xfBB6Eed8e7aa03B138556eeDaF5D271A5E1e43ef",
+      "previousState": "suspended",
+      "state": "eligible",
+      "reason": "eligible",
+      "tvl": "4019285244455976161205923",
+      "minimumTVL": "0"
+    },
+    {
+      "name": "SeasonStarted",
+      "address": "0x424fedb12512ce4fa0840d52fa950ef576a5057c",
+      "logIndex": 78,
+      "rewardPerEvent": "22",
+      "nextRebalanceEvent": "1797325796"
+    },
+    {
+      "name": "SeasonAccountsSynced",
+      "address": "0x424fedb12512ce4fa0840d52fa950ef576a5057c",
+      "logIndex": 79,
+      "season": "1797322196",
+      "processed": "1",
+      "requested": "1"
+    }
+  ],
+  "tokenTransfers": [],
+  "inventory": {
+    "scope": "transaction",
+    "changes": []
+  },
+  "eventStatus": "available",
+  "state": {
+    "scope": "block-boundary",
+    "before": {
+      "blockNumber": "70659103",
+      "blockHash": "0x8fa0d9d520c1c9096705cebd39b584a28a0143c750bdcde3eb4b42ecf17268f7",
+      "treasury": "0xea422a5034458acf9796025e366b057617143307"
+    },
+    "after": {
+      "blockNumber": "70659104",
+      "blockHash": "0x1471ddde1d1d762207e28562ac4117e4cfb47c9c331e9eb71ffee09648aafdab",
+      "treasury": "0xea422a5034458acf9796025e366b057617143307"
+    },
+    "pools": {
+      "status": "available",
+      "changes": []
+    },
+    "positions": {
+      "status": "available",
+      "changes": []
+    },
+    "markets": {
+      "status": "available",
+      "changes": [
+        {
+          "key": "0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+          "before": {
+            "state": "suspended",
+            "referenceMarket": "0x0000000000000000000000000000000000000000",
+            "checkedAt": "1797195682",
+            "poolBalanceStablecoin": "4655102262127913612997928"
+          },
+          "after": {
+            "state": "eligible",
+            "referenceMarket": "0x0000000000000000000000000000000000000000",
+            "checkedAt": "1797322196",
+            "poolBalanceStablecoin": "4019285244455976161205923"
+          }
+        }
+      ],
+      "unavailable": []
+    },
+    "tokenBalances": {
+      "status": "available",
+      "changes": [],
+      "unavailable": []
+    }
+  }
+}
