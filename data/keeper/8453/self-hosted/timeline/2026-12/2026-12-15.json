@@ -4,6 +4,64 @@
   "day": "2026-12-15",
   "transactions": [
     {
+      "hash": "0xe4b8bf3379a78058f7aaa13e54f8eaab26c5ecc3ec7e13b435d114f851c42150",
+      "runId": "self-hosted-2026-12-15T07:02:56.842Z",
+      "time": "2026-12-15T07:08:06.000Z",
+      "blockNumber": "70640553",
+      "blockHash": "0xec82a5c5706721a7c6aabb999aa53d757477bd57cd4d1df106bc7110f67ecc3e",
+      "transactionIndex": 20,
+      "method": "x7",
+      "status": "confirmed",
+      "gasUsed": "10856657",
+      "feeWei": "70581844711830",
+      "detail": "transactions/e4/0xe4b8bf3379a78058f7aaa13e54f8eaab26c5ecc3ec7e13b435d114f851c42150.json",
+      "eventCount": 16,
+      "eventStatus": "available",
+      "poolChanges": 0,
+      "positionChanges": 1,
+      "inventoryChanges": 2,
+      "diagnostics": {
+        "markets": [
+          "0x42609aa1e58c5dd7e5a012dc74118fff975f0eac",
+          "0xb775272e537cc670c65dc852908ad47015244eaf"
+        ],
+        "tokens": [
+          "0x4200000000000000000000000000000000000006",
+          "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42",
+          "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "0xb2000000000000000000001e800a7f5189430cd0",
+          "0xb2000000000000000000002d0ba3164cc74f58b7",
+          "0xb20000000000000000000078ee7ce2fe4908108c",
+          "0xb2000000000000000000007b9fcbd005511acbd5",
+          "0xb2000000000000000000008bc8786b856e61707c",
+          "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
+        ],
+        "events": {
+          "MarketStateChanged": "1",
+          "InventoryBalanceChanged": "2",
+          "PoolSynced": "2",
+          "PoolRotation": "1",
+          "FeesConverted": "7",
+          "SeasonStarted": "1",
+          "SeasonAccountsSynced": "1",
+          "RewardClaimed": "1"
+        },
+        "fees": {
+          "0x42609aa1e58c5dd7e5a012dc74118fff975f0eac/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "259"
+        },
+        "marketReasons": {
+          "rank-displaced": "1"
+        },
+        "rotations": {
+          "no-candidate": "1"
+        },
+        "deferred": {},
+        "seasonAccounts": {
+          "1797318486": "1"
+        }
+      }
+    },
+    {
       "hash": "0xb9fe31240afb7a3c02ec2f1dfd791bc1d96ac9de5e6d3dd2cbebbeab1e2a4e58",
       "runId": "self-hosted-2026-12-15T07:02:56.842Z",
       "time": "2026-12-15T07:05:41.000Z",
@@ -154,20 +212,25 @@
     }
   ],
   "totals": {
-    "transactions": 2,
-    "withDiagnostics": 2,
-    "gasUsed": "31481573",
-    "feeWei": "204638018310003",
+    "transactions": 3,
+    "withDiagnostics": 3,
+    "gasUsed": "42338230",
+    "feeWei": "275219863021833",
     "reverted": 0,
     "events": {
-      "MarketStateChanged": "9",
-      "InventoryBalanceChanged": "11",
-      "PoolSynced": "15",
-      "PoolRotation": "6",
+      "MarketStateChanged": "10",
+      "InventoryBalanceChanged": "13",
+      "PoolSynced": "17",
+      "PoolRotation": "7",
+      "FeesConverted": "7",
+      "SeasonStarted": "1",
+      "SeasonAccountsSynced": "1",
+      "RewardClaimed": "1",
       "MarketRegistered": "3",
       "PoolSwap": "1"
     },
     "fees": {
+      "0x42609aa1e58c5dd7e5a012dc74118fff975f0eac/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "259",
       "0xb2cc224c1c9fee385f8ad6a55b4d94e92359dc59/0x4200000000000000000000000000000000000006": "555357919905899",
       "0xb2cc224c1c9fee385f8ad6a55b4d94e92359dc59/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "828451",
       "0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "128627",
@@ -194,16 +257,18 @@
       "0xb94b22332abf5f89877a14cc88f2abc48c34b3df/0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "72"
     },
     "marketReasons": {
-      "rank-displaced": "2",
+      "rank-displaced": "3",
       "below-minimum": "3",
       "eligible": "3",
       "factory-absent": "1"
     },
     "rotations": {
-      "no-candidate": "5",
+      "no-candidate": "6",
       "funded": "1"
     },
     "deferred": {},
-    "seasonAccounts": {}
+    "seasonAccounts": {
+      "1797318486": "1"
+    }
   }
 }
