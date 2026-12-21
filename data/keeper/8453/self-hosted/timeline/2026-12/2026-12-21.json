@@ -4,6 +4,97 @@
   "day": "2026-12-21",
   "transactions": [
     {
+      "hash": "0x60beb4814e50f4242ed483308e8b8bdab85b5fa3b3ae46a8ac2dc93c66130400",
+      "runId": "self-hosted-2026-12-20T17:05:19.856Z",
+      "time": "2026-12-21T19:15:30.000Z",
+      "blockNumber": "73450774",
+      "blockHash": "0x8e2204131a71866d62af34b0e8b1a9e47d9eaaabf0ed4f8490050bb4dd85b7dd",
+      "transactionIndex": 24,
+      "method": "x7",
+      "status": "confirmed",
+      "gasUsed": "209439",
+      "feeWei": "1363136700575",
+      "detail": "transactions/60/0x60beb4814e50f4242ed483308e8b8bdab85b5fa3b3ae46a8ac2dc93c66130400.json",
+      "eventCount": 2,
+      "eventStatus": "available",
+      "poolChanges": 0,
+      "positionChanges": 0,
+      "inventoryChanges": 0,
+      "diagnostics": {
+        "markets": [
+          "0x42609aa1e58c5dd7e5a012dc74118fff975f0eac"
+        ],
+        "tokens": [
+          "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
+        ],
+        "events": {
+          "PoolTimerChanged": "1"
+        },
+        "fees": {},
+        "marketReasons": {},
+        "rotations": {},
+        "deferred": {},
+        "seasonAccounts": {},
+        "poolMoves": [
+          {
+            "market": "0x42609aa1e58c5dd7e5a012dc74118fff975f0eac",
+            "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "token1": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
+            "factoryName": "Aero Slipstream",
+            "symbol0": "USDC",
+            "symbol1": "cbBTC",
+            "decimals0": 6,
+            "decimals1": 8,
+            "scope": "transaction",
+            "before": {
+              "tick": -61045,
+              "outsideSince": "0",
+              "waitSeconds": 1080,
+              "ranges": [
+                {
+                  "lower": -61200,
+                  "upper": -61100,
+                  "liquidity": "516609305"
+                },
+                {
+                  "lower": -61100,
+                  "upper": -61050,
+                  "liquidity": "539944389"
+                }
+              ]
+            },
+            "after": {
+              "tick": -61045,
+              "outsideSince": "1797880530",
+              "waitSeconds": 1080,
+              "ranges": [
+                {
+                  "lower": -61200,
+                  "upper": -61100,
+                  "liquidity": "516609305"
+                },
+                {
+                  "lower": -61100,
+                  "upper": -61050,
+                  "liquidity": "539944389"
+                }
+              ]
+            },
+            "actions": [
+              {
+                "name": "PoolTimerChanged",
+                "market": "0x42609aA1E58C5dD7E5a012DC74118fFf975F0Eac",
+                "previousSince": "0",
+                "outsideSince": "1797880530"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "hash": "0xe44dd6eb4443c7f1a1763f94aabae2ac4b6c6a8274d9d2f149d3341cf6e9c0a6",
       "runId": "self-hosted-2026-12-20T17:05:19.856Z",
       "time": "2026-12-21T19:15:05.000Z",
@@ -45386,17 +45477,17 @@
     }
   ],
   "totals": {
-    "transactions": 300,
-    "withDiagnostics": 300,
-    "gasUsed": "1144334106",
-    "feeWei": "7474793850916639",
+    "transactions": 301,
+    "withDiagnostics": 301,
+    "gasUsed": "1144543545",
+    "feeWei": "7476156987617214",
     "reverted": 0,
     "events": {
+      "PoolTimerChanged": "187",
       "FeesConverted": "139",
       "SeasonStarted": "19",
       "SeasonAccountsSynced": "19",
       "PoolSynced": "410",
-      "PoolTimerChanged": "186",
       "PoolWorkPending": "3",
       "PoolSwap": "96",
       "InventoryBalanceChanged": "32",
