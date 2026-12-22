@@ -4,6 +4,102 @@
   "day": "2026-12-22",
   "transactions": [
     {
+      "hash": "0x367cee3a40edf17bd39f33e4c764c850db2c6429015a218ac6b6028b795e6885",
+      "runId": "self-hosted-2026-12-20T17:05:19.856Z",
+      "time": "2026-12-22T20:18:49.000Z",
+      "blockNumber": "73901768",
+      "blockHash": "0x7b3a29adebccbff078454f41d5fb42d29cc79df75caeb123120162f38d8d09a5",
+      "transactionIndex": 26,
+      "method": "x7",
+      "status": "confirmed",
+      "gasUsed": "7057431",
+      "feeWei": "45874466596173",
+      "detail": "transactions/36/0x367cee3a40edf17bd39f33e4c764c850db2c6429015a218ac6b6028b795e6885.json",
+      "eventCount": 3,
+      "eventStatus": "available",
+      "poolChanges": 0,
+      "positionChanges": 1,
+      "inventoryChanges": 0,
+      "diagnostics": {
+        "markets": [
+          "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec"
+        ],
+        "tokens": [
+          "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "0xb20000000000000000000078ee7ce2fe4908108c"
+        ],
+        "events": {
+          "PoolSynced": "1"
+        },
+        "fees": {
+          "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec/0xb20000000000000000000078ee7ce2fe4908108c": "2"
+        },
+        "marketReasons": {},
+        "rotations": {},
+        "deferred": {},
+        "seasonAccounts": {},
+        "poolMoves": [
+          {
+            "market": "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
+            "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "token1": "0xb20000000000000000000078ee7ce2fe4908108c",
+            "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
+            "factoryName": "Aero Slipstream",
+            "symbol0": "USDC",
+            "symbol1": "NVDAc",
+            "decimals0": 6,
+            "decimals1": 8,
+            "scope": "transaction",
+            "before": {
+              "tick": -3001,
+              "outsideSince": "0",
+              "waitSeconds": 1080,
+              "ranges": [
+                {
+                  "lower": -3170,
+                  "upper": -2890,
+                  "liquidity": "9960758"
+                },
+                {
+                  "lower": -3170,
+                  "upper": -3030,
+                  "liquidity": "47458708872"
+                }
+              ]
+            },
+            "after": {
+              "tick": -3001,
+              "outsideSince": "0",
+              "waitSeconds": 1080,
+              "ranges": [
+                {
+                  "lower": -3110,
+                  "upper": -2910,
+                  "liquidity": "16245537"
+                },
+                {
+                  "lower": -3110,
+                  "upper": -3010,
+                  "liquidity": "66312876100"
+                }
+              ]
+            },
+            "actions": [
+              {
+                "name": "PoolSynced",
+                "market": "0xF668e21993f0ACd7ab00BB1cFbAeD0df28A3C8EC",
+                "action": "narrow",
+                "paid0": "0",
+                "paid1": "2",
+                "amount0": "85583",
+                "amount1": "284589563"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
       "hash": "0x49e422c0b5b28c9fdc7da8d8b9908bee73d03c487f34e83220aa9b2948454d29",
       "runId": "self-hosted-2026-12-20T17:05:19.856Z",
       "time": "2026-12-22T20:18:24.000Z",
@@ -54742,15 +54838,15 @@
     }
   ],
   "totals": {
-    "transactions": 380,
-    "withDiagnostics": 380,
-    "gasUsed": "1563233634",
-    "feeWei": "10234995810331465",
+    "transactions": 381,
+    "withDiagnostics": 381,
+    "gasUsed": "1570291065",
+    "feeWei": "10280870276927638",
     "reverted": 0,
     "events": {
+      "PoolSynced": "473",
       "PoolTimerChanged": "206",
       "PoolSwap": "69",
-      "PoolSynced": "472",
       "PoolWorkPending": "48",
       "FeesConverted": "119",
       "SeasonStarted": "20",
@@ -54759,12 +54855,12 @@
       "RewardClaimed": "1"
     },
     "fees": {
+      "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec/0xb20000000000000000000078ee7ce2fe4908108c": "578786",
       "0x25b45ff27bd03dafa0c0bf458762ffd0911fa9de/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "71651",
       "0x25b45ff27bd03dafa0c0bf458762ffd0911fa9de/0xb2000000000000000000006f944897540579d3f2": "101830",
       "0x4a7af46bc8abc00048c6c7920a1488daf568366c/0x4200000000000000000000000000000000000006": "1033179134922005",
       "0x4a7af46bc8abc00048c6c7920a1488daf568366c/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "1751531",
       "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "451016",
-      "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec/0xb20000000000000000000078ee7ce2fe4908108c": "578784",
       "0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "359565",
       "0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef/0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "741",
       "0x18907cae5a9c7b45f85c5d2e1f7508c27c134f83/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "30337",
