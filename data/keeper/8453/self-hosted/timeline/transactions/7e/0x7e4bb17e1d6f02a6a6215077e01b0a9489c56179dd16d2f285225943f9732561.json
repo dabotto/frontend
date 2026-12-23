@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 1,
+  "chainId": 8453,
+  "transaction": {
+    "hash": "0x7e4bb17e1d6f02a6a6215077e01b0a9489c56179dd16d2f285225943f9732561",
+    "runId": "self-hosted-2026-12-22T23:19:05.293Z",
+    "time": "2026-12-23T17:45:06.000Z",
+    "blockNumber": "74287654",
+    "blockHash": "0x4d56bb1c4571d03a3939e52f8107e63e314f91b41c7669f4544264873ae3b913",
+    "transactionIndex": 26,
+    "method": "x7",
+    "status": "confirmed",
+    "gasUsed": "7302608",
+    "feeWei": "47632111904056",
+    "detail": "transactions/7e/0x7e4bb17e1d6f02a6a6215077e01b0a9489c56179dd16d2f285225943f9732561.json",
+    "eventCount": 3,
+    "eventStatus": "available",
+    "poolChanges": 0,
+    "positionChanges": 1,
+    "inventoryChanges": 0,
+    "diagnostics": {
+      "markets": [
+        "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3"
+      ],
+      "tokens": [
+        "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "0xb2000000000000000000002d0ba3164cc74f58b7"
+      ],
+      "events": {
+        "PoolSynced": "1"
+      },
+      "fees": {
+        "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "16932",
+        "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3/0xb2000000000000000000002d0ba3164cc74f58b7": "1635"
+      },
+      "marketReasons": {},
+      "rotations": {},
+      "deferred": {},
+      "seasonAccounts": {},
+      "poolMoves": [
+        {
+          "market": "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
+          "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "token1": "0xb2000000000000000000002d0ba3164cc74f58b7",
+          "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
+          "factoryName": "Aero Slipstream",
+          "symbol0": "USDC",
+          "symbol1": "GOOGLc",
+          "decimals0": 6,
+          "decimals1": 8,
+          "scope": "transaction",
+          "before": {
+            "tick": -10614,
+            "outsideSince": "0",
+            "waitSeconds": 1080,
+            "ranges": [
+              {
+                "lower": -10760,
+                "upper": -10400,
+                "liquidity": "10028454"
+              },
+              {
+                "lower": -10760,
+                "upper": -10580,
+                "liquidity": "22080766589"
+              }
+            ]
+          },
+          "after": {
+            "tick": -10614,
+            "outsideSince": "0",
+            "waitSeconds": 1080,
+            "ranges": [
+              {
+                "lower": -10700,
+                "upper": -10540,
+                "liquidity": "10182431395"
+              },
+              {
+                "lower": -10700,
+                "upper": -10620,
+                "liquidity": "29318470481"
+              }
+            ]
+          },
+          "actions": [
+            {
+              "name": "PoolSynced",
+              "market": "0x16c70F04C3080a127486Cdf5a4C33c066bBF47C3",
+              "action": "narrow",
+              "paid0": "16932",
+              "paid1": "1635",
+              "amount0": "63907449",
+              "amount1": "94524883"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "receipt": {
+    "from": "0x6d494ec741b1b32ff5b91d8f3d1f9cf5244ce36c",
+    "to": "0x424fedb12512ce4fa0840d52fa950ef576a5057c",
+    "gasUsed": "7302608",
+    "effectiveGasPrice": "6522304",
+    "l1Fee": "2282535224",
+    "fee": "47632111904056",
+    "l1GasUsed": "1982",
+    "l1GasPrice": "185986279"
+  },
+  "work": {
+    "submitted": 1,
+    "deferred": 0
+  },
+  "events": [
+    {
+      "name": "PoolRangeSnapshot",
+      "address": "0xea422a5034458acf9796025e366b057617143307",
+      "logIndex": 23,
+      "market": "0x16c70F04C3080a127486Cdf5a4C33c066bBF47C3",
+      "afterWork": false,
+      "tick": "-10614",
+      "outsideSince": "0",
+      "waitSeconds": "1080",
+      "positions": [
+        {
+          "lower": -10760,
+          "upper": -10400,
+          "liquidity": "10028454"
+        },
+        {
+          "lower": -10760,
+          "upper": -10580,
+          "liquidity": "22080766589"
+        }
+      ]
+    },
+    {
+      "name": "PoolRangeSnapshot",
+      "address": "0xea422a5034458acf9796025e366b057617143307",
+      "logIndex": 41,
+      "market": "0x16c70F04C3080a127486Cdf5a4C33c066bBF47C3",
+      "afterWork": true,
+      "tick": "-10614",
+      "outsideSince": "0",
+      "waitSeconds": "1080",
+      "positions": [
+        {
+          "lower": -10700,
+          "upper": -10540,
+          "liquidity": "10182431395"
+        },
+        {
+          "lower": -10700,
+          "upper": -10620,
+          "liquidity": "29318470481"
+        }
+      ]
+    },
+    {
+      "name": "PoolSynced",
+      "address": "0xea422a5034458acf9796025e366b057617143307",
+      "logIndex": 42,
+      "market": "0x16c70F04C3080a127486Cdf5a4C33c066bBF47C3",
+      "action": "narrow",
+      "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "token1": "0xb2000000000000000000002D0BA3164cc74f58B7",
+      "sqrtPriceX96": "46602751876104337120661049752",
+      "paid0": "16932",
+      "paid1": "1635",
+      "amount0": "63907449",
+      "amount1": "94524883"
+    }
+  ],
+  "tokenTransfers": [
+    {
+      "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "from": "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
+      "to": "0xea422a5034458acf9796025e366b057617143307",
+      "amount": "181438",
+      "logIndex": 27
+    },
+    {
+      "token": "0xb2000000000000000000002d0ba3164cc74f58b7",
+      "from": "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
+      "to": "0xea422a5034458acf9796025e366b057617143307",
+      "amount": "42912",
+      "logIndex": 28
+    },
+    {
+      "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "from": "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
+      "to": "0xea422a5034458acf9796025e366b057617143307",
+      "amount": "63742943",
+      "logIndex": 31
+    },
+    {
+      "token": "0xb2000000000000000000002d0ba3164cc74f58b7",
+      "from": "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
+      "to": "0xea422a5034458acf9796025e366b057617143307",
+      "amount": "94483606",
+      "logIndex": 32
+    },
+    {
+      "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "from": "0xea422a5034458acf9796025e366b057617143307",
+      "to": "0x424fedb12512ce4fa0840d52fa950ef576a5057c",
+      "amount": "16932",
+      "logIndex": 34
+    },
+    {
+      "token": "0xb2000000000000000000002d0ba3164cc74f58b7",
+      "from": "0xea422a5034458acf9796025e366b057617143307",
+      "to": "0x424fedb12512ce4fa0840d52fa950ef576a5057c",
+      "amount": "1635",
+      "logIndex": 35
+    },
+    {
+      "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "from": "0xea422a5034458acf9796025e366b057617143307",
+      "to": "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
+      "amount": "63907449",
+      "logIndex": 36
+    },
+    {
+      "token": "0xb2000000000000000000002d0ba3164cc74f58b7",
+      "from": "0xea422a5034458acf9796025e366b057617143307",
+      "to": "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
+      "amount": "25705228",
+      "logIndex": 37
+    },
+    {
+      "token": "0xb2000000000000000000002d0ba3164cc74f58b7",
+      "from": "0xea422a5034458acf9796025e366b057617143307",
+      "to": "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
+      "amount": "68819655",
+      "logIndex": 39
+    }
+  ],
+  "inventory": {
+    "scope": "transaction",
+    "changes": []
+  },
+  "eventStatus": "available",
+  "state": {
+    "scope": "block-boundary",
+    "before": {
+      "blockNumber": "74287653",
+      "blockHash": "0xcd270db73ad1c124568bba0bdad88e6f8f0576ac5539c80a26c5645b03682ace",
+      "treasury": "0xea422a5034458acf9796025e366b057617143307"
+    },
+    "after": {
+      "blockNumber": "74287654",
+      "blockHash": "0x4d56bb1c4571d03a3939e52f8107e63e314f91b41c7669f4544264873ae3b913",
+      "treasury": "0xea422a5034458acf9796025e366b057617143307"
+    },
+    "pools": {
+      "status": "available",
+      "changes": []
+    },
+    "positions": {
+      "status": "available",
+      "changes": [
+        {
+          "key": "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
+          "before": {
+            "ranges": [
+              {
+                "lower": -10760,
+                "upper": -10400
+              },
+              {
+                "lower": -10760,
+                "upper": -10580
+              }
+            ]
+          },
+          "after": {
+            "ranges": [
+              {
+                "lower": -10700,
+                "upper": -10540
+              },
+              {
+                "lower": -10700,
+                "upper": -10620
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "markets": {
+      "status": "available",
+      "changes": [],
+      "unavailable": []
+    },
+    "tokenBalances": {
+      "status": "available",
+      "changes": [
+        {
+          "key": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913/0x424fedb12512ce4fa0840d52fa950ef576a5057c",
+          "before": "17380518",
+          "after": "17397450"
+        },
+        {
+          "key": "0xb2000000000000000000002d0ba3164cc74f58b7/0x424fedb12512ce4fa0840d52fa950ef576a5057c",
+          "before": "4724",
+          "after": "6359"
+        }
+      ],
+      "unavailable": []
+    }
+  }
+}
