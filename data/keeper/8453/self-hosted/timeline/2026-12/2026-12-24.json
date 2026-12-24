@@ -4,6 +4,135 @@
   "day": "2026-12-24",
   "transactions": [
     {
+      "hash": "0xe915e08b9e5b97f63cf5f21201f24d767cc133a98de27e99d370e3f87c49c4f0",
+      "runId": "self-hosted-2026-12-23T19:33:15.735Z",
+      "time": "2026-12-24T10:18:09.000Z",
+      "blockNumber": "74585567",
+      "blockHash": "0xd43e8f5a916e328338eefc7c8a3b59a04b4e7f6d8ce06e7fdbb6c5562349adee",
+      "transactionIndex": 10,
+      "method": "x7",
+      "status": "confirmed",
+      "gasUsed": "180267",
+      "feeWei": "1172926526490",
+      "detail": "transactions/e9/0xe915e08b9e5b97f63cf5f21201f24d767cc133a98de27e99d370e3f87c49c4f0.json",
+      "eventCount": 2,
+      "eventStatus": "available",
+      "poolChanges": 0,
+      "positionChanges": 0,
+      "inventoryChanges": 0,
+      "diagnostics": {
+        "markets": [
+          "0x599c4225fe90214795a0be228d20d7680f8ced15"
+        ],
+        "tokens": [
+          "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "0xb20000000000000000000016e38fd364d271ba28"
+        ],
+        "events": {
+          "PoolTimerChanged": "1"
+        },
+        "fees": {},
+        "marketReasons": {},
+        "rotations": {},
+        "deferred": {},
+        "seasonAccounts": {},
+        "poolMoves": [
+          {
+            "market": "0x599c4225fe90214795a0be228d20d7680f8ced15",
+            "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "token1": "0xb20000000000000000000016e38fd364d271ba28",
+            "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
+            "factoryName": "Aero Slipstream",
+            "symbol0": "USDC",
+            "symbol1": "ANTc",
+            "decimals0": 6,
+            "decimals1": 8,
+            "scope": "transaction",
+            "before": {
+              "tick": -4476,
+              "outsideSince": "1798107343",
+              "waitSeconds": 3600,
+              "ranges": [
+                {
+                  "lower": -4480,
+                  "upper": -4260,
+                  "liquidity": "10569245883"
+                },
+                {
+                  "lower": -4360,
+                  "upper": -4250,
+                  "liquidity": "39696811224"
+                }
+              ]
+            },
+            "after": {
+              "tick": -4476,
+              "outsideSince": "0",
+              "waitSeconds": 3600,
+              "ranges": [
+                {
+                  "lower": -4480,
+                  "upper": -4260,
+                  "liquidity": "10569245883"
+                },
+                {
+                  "lower": -4360,
+                  "upper": -4250,
+                  "liquidity": "39696811224"
+                }
+              ]
+            },
+            "actions": [
+              {
+                "name": "PoolTimerChanged",
+                "market": "0x599C4225FE90214795a0be228D20d7680f8CED15",
+                "previousSince": "1798107343",
+                "outsideSince": "0"
+              }
+            ],
+            "valuation": {
+              "anchor": 0,
+              "anchorPrice": 1,
+              "sqrtPriceX96": "63343696226786689648238264320",
+              "tokenPrices": [
+                1,
+                156.44164144752222
+              ],
+              "ticks": {
+                "-4476": 156.45177374081513,
+                "-4480": 156.51436383804366,
+                "-4260": 153.10881647819718,
+                "-4360": 154.64750834724316,
+                "-4250": 152.95579183789508
+              },
+              "actions": [
+                {}
+              ]
+            }
+          }
+        ],
+        "tokenSymbols": {
+          "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "USDC",
+          "0xb20000000000000000000016e38fd364d271ba28": "ANTc",
+          "0xb2000000000000000000001e800a7f5189430cd0": "TSLAc",
+          "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "cbBTC",
+          "0xb20000000000000000000078ee7ce2fe4908108c": "NVDAc",
+          "0xb200000000000000000000397293cb8cda9a10c5": "SNDKc",
+          "0xb2000000000000000000007b9fcbd005511acbd5": "SPCXc",
+          "0xb2000000000000000000002d0ba3164cc74f58b7": "GOOGLc",
+          "0x4200000000000000000000000000000000000006": "WETH",
+          "0xb2000000000000000000008bc8786b856e61707c": "METAc",
+          "0xb200000000000000000000d9192b6b456483c2e8": "AMZNc",
+          "0xb200000000000000000000fd2f87532b90095211": "MUc"
+        }
+      },
+      "valuation": {
+        "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "symbol": "USDC",
+        "ethPrice": 1566.733864
+      }
+    },
+    {
       "hash": "0x7bd29278fc174acf056e49c165eee7772f7cbb0162dbd60a5035bce94ce6a36d",
       "runId": "self-hosted-2026-12-23T19:33:15.735Z",
       "time": "2026-12-24T10:15:43.000Z",
@@ -15358,13 +15487,13 @@
     }
   ],
   "totals": {
-    "transactions": 92,
-    "withDiagnostics": 92,
-    "gasUsed": "314027365",
-    "feeWei": "2044424788335251",
+    "transactions": 93,
+    "withDiagnostics": 93,
+    "gasUsed": "314207632",
+    "feeWei": "2045597714861741",
     "reverted": 0,
     "events": {
-      "PoolTimerChanged": "47",
+      "PoolTimerChanged": "48",
       "PoolSynced": "77",
       "FeesConverted": "26",
       "SeasonStarted": "10",
