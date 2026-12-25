@@ -47,7 +47,127 @@
       "tokenSymbols": {
         "0x4200000000000000000000000000000000000006": "WETH",
         "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "USDC"
-      }
+      },
+      "poolMoves": [
+        {
+          "market": "0x72ab388e2e2f6facef59e3c3fa2c4e29011c2d38",
+          "scope": "block-boundary",
+          "actions": [
+            {
+              "name": "MarketStateChanged",
+              "address": "0xea422a5034458acf9796025e366b057617143307",
+              "logIndex": 16,
+              "market": "0x72AB388E2E2F6FaceF59E3C3FA2C4E29011c2D38",
+              "previousState": "unknown",
+              "state": "exiting",
+              "reason": "rank-displaced",
+              "tvl": "2543765788657740145866346",
+              "minimumTVL": "340000000000000000000000"
+            },
+            {
+              "name": "PoolSynced",
+              "address": "0xea422a5034458acf9796025e366b057617143307",
+              "logIndex": 31,
+              "market": "0x72AB388E2E2F6FaceF59E3C3FA2C4E29011c2D38",
+              "action": "exit",
+              "token0": "0x4200000000000000000000000000000000000006",
+              "token1": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "sqrtPriceX96": "3045150494778092637126656",
+              "paid0": "72535758353",
+              "paid1": "193",
+              "amount0": "123970058381473853",
+              "amount1": "10268683"
+            },
+            {
+              "name": "PoolRotation",
+              "address": "0xea422a5034458acf9796025e366b057617143307",
+              "logIndex": 32,
+              "market": "0x72AB388E2E2F6FaceF59E3C3FA2C4E29011c2D38",
+              "replacement": "0x0000000000000000000000000000000000000000",
+              "token": "0x4200000000000000000000000000000000000006",
+              "closed": true,
+              "outcome": "no-candidate"
+            }
+          ],
+          "token0": "0x4200000000000000000000000000000000000006",
+          "token1": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "before": {
+            "ranges": [
+              {
+                "lower": -203352,
+                "upper": -202916
+              },
+              {
+                "lower": -203352,
+                "upper": -203134
+              }
+            ],
+            "valuation": {
+              "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              "blockNumber": "70023925",
+              "anchor": 1,
+              "anchorPrice": 1,
+              "ticks": {
+                "-203352": 1475.6263285236312,
+                "-202916": 1541.3834376739917,
+                "-203134": 1508.1465389616505
+              }
+            },
+            "tick": -203341,
+            "outsideSince": "0",
+            "waitSeconds": 60
+          },
+          "after": null,
+          "positionBalances": {
+            "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "symbol": "USDC",
+            "decimals": 6,
+            "before": {
+              "amount0": "183136559",
+              "amount1": "10268600",
+              "source": "block"
+            },
+            "after": {
+              "amount0": "0",
+              "amount1": "0",
+              "source": "empty"
+            }
+          }
+        },
+        {
+          "market": "0x0000000000000000000000000000000000000000",
+          "scope": "block-boundary",
+          "actions": [
+            {
+              "name": "PoolRotation",
+              "address": "0xea422a5034458acf9796025e366b057617143307",
+              "logIndex": 32,
+              "market": "0x72AB388E2E2F6FaceF59E3C3FA2C4E29011c2D38",
+              "replacement": "0x0000000000000000000000000000000000000000",
+              "token": "0x4200000000000000000000000000000000000006",
+              "closed": true,
+              "outcome": "no-candidate"
+            }
+          ],
+          "before": null,
+          "positionBalances": {
+            "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "symbol": "USDC",
+            "decimals": 6,
+            "before": {
+              "amount0": "0",
+              "amount1": "0",
+              "source": "empty"
+            },
+            "after": {
+              "amount0": "0",
+              "amount1": "0",
+              "source": "empty"
+            }
+          },
+          "after": null
+        }
+      ]
     },
     "valuation": {
       "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",

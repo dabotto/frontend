@@ -45,7 +45,136 @@
         "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42": "EURC",
         "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "USDC",
         "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "cbBTC"
-      }
+      },
+      "poolMoves": [
+        {
+          "market": "0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+          "scope": "block-boundary",
+          "actions": [
+            {
+              "name": "PoolSwap",
+              "address": "0xea422a5034458acf9796025e366b057617143307",
+              "logIndex": 13,
+              "market": "0xfBB6Eed8e7aa03B138556eeDaF5D271A5E1e43ef",
+              "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+              "tokenOut": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "amountIn": "27852",
+              "minimumOut": "12493114",
+              "amountOut": "12493114"
+            },
+            {
+              "name": "PoolSynced",
+              "address": "0xea422a5034458acf9796025e366b057617143307",
+              "logIndex": 18,
+              "market": "0xfBB6Eed8e7aa03B138556eeDaF5D271A5E1e43ef",
+              "action": "allocate",
+              "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "token1": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+              "sqrtPriceX96": "3739926712682015247453482955",
+              "paid0": "0",
+              "paid1": "0",
+              "amount0": "12096976",
+              "amount1": "27854"
+            }
+          ],
+          "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "token1": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+          "before": {
+            "tick": -61069,
+            "outsideSince": "0",
+            "waitSeconds": 60,
+            "ranges": [
+              {
+                "lower": -61210,
+                "upper": -61010
+              },
+              {
+                "lower": -61150,
+                "upper": -60950
+              },
+              {
+                "lower": -61160,
+                "upper": -60960
+              },
+              {
+                "lower": -61170,
+                "upper": -60970
+              }
+            ]
+          },
+          "positionBalances": {
+            "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "symbol": "USDC",
+            "decimals": 6,
+            "before": {
+              "amount0": "105103193",
+              "amount1": "143052047",
+              "source": "block"
+            },
+            "after": {
+              "amount0": "117183849",
+              "amount1": "155568751",
+              "source": "block"
+            }
+          },
+          "after": {
+            "tick": -61069,
+            "outsideSince": "0",
+            "waitSeconds": 60,
+            "ranges": [
+              {
+                "lower": -61210,
+                "upper": -61010
+              },
+              {
+                "lower": -61150,
+                "upper": -60950
+              },
+              {
+                "lower": -61160,
+                "upper": -60960
+              },
+              {
+                "lower": -61170,
+                "upper": -60970
+              }
+            ]
+          }
+        },
+        {
+          "market": "0xdc65a7a69e1d647b12e87de6c1c7a84db80c0703",
+          "scope": "block-boundary",
+          "actions": [
+            {
+              "name": "PoolWorkDeferred",
+              "address": "0xea422a5034458acf9796025e366b057617143307",
+              "logIndex": 19,
+              "market": "0xdc65a7a69E1d647b12E87de6C1C7a84Db80C0703",
+              "operation": "deposit",
+              "guard": "reference-unavailable",
+              "minimum": "143807",
+              "observed": "0"
+            }
+          ],
+          "before": null,
+          "positionBalances": {
+            "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "symbol": "USDC",
+            "decimals": 6,
+            "before": {
+              "amount0": "0",
+              "amount1": "0",
+              "source": "empty"
+            },
+            "after": {
+              "amount0": "0",
+              "amount1": "0",
+              "source": "empty"
+            }
+          },
+          "after": null
+        }
+      ]
     },
     "valuation": {
       "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",

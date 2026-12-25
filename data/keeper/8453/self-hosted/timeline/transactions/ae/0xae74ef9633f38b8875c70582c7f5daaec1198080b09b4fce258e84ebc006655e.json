@@ -39,7 +39,62 @@
       "tokenSymbols": {
         "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "USDC",
         "0xb20000000000000000000016e38fd364d271ba28": "ANTc"
-      }
+      },
+      "poolMoves": [
+        {
+          "market": "0x599c4225fe90214795a0be228d20d7680f8ced15",
+          "scope": "block-boundary",
+          "actions": [
+            {
+              "name": "PoolWorkDeferred",
+              "address": "0xea422a5034458acf9796025e366b057617143307",
+              "logIndex": 156,
+              "market": "0x599C4225FE90214795a0be228D20d7680f8CED15",
+              "operation": "rebalance",
+              "guard": "outside-price-band",
+              "minimum": "0",
+              "observed": "0"
+            }
+          ],
+          "before": {
+            "tick": -2948,
+            "outsideSince": "1797396532",
+            "waitSeconds": 60,
+            "ranges": [
+              {
+                "lower": -2810,
+                "upper": -2610
+              }
+            ]
+          },
+          "positionBalances": {
+            "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "symbol": "USDC",
+            "decimals": 6,
+            "before": {
+              "amount0": "10134629",
+              "amount1": "7711",
+              "source": "block"
+            },
+            "after": {
+              "amount0": "10134629",
+              "amount1": "7711",
+              "source": "block"
+            }
+          },
+          "after": {
+            "tick": -2948,
+            "outsideSince": "1797396532",
+            "waitSeconds": 60,
+            "ranges": [
+              {
+                "lower": -2810,
+                "upper": -2610
+              }
+            ]
+          }
+        }
+      ]
     },
     "valuation": {
       "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",

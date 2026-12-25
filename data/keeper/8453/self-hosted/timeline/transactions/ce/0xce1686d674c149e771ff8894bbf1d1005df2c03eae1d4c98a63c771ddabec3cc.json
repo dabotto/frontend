@@ -48,7 +48,145 @@
         "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "USDC",
         "0xb2000000000000000000000d8ce462e99ee7a47b": "AMDc",
         "0xb2000000000000000000002601c5c94f435da168": "HTZc"
-      }
+      },
+      "poolMoves": [
+        {
+          "market": "0x4dffb33a4e4059de45c7bc82212a6d25f62c6f30",
+          "scope": "block-boundary",
+          "actions": [
+            {
+              "name": "PoolWorkDeferred",
+              "address": "0xea422a5034458acf9796025e366b057617143307",
+              "logIndex": 13,
+              "market": "0x4DFfb33A4e4059De45C7Bc82212A6d25F62c6f30",
+              "operation": "deposit",
+              "guard": "outside-price-band",
+              "minimum": "0",
+              "observed": "0"
+            }
+          ],
+          "before": null,
+          "positionBalances": {
+            "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "symbol": "USDC",
+            "decimals": 6,
+            "before": {
+              "amount0": "0",
+              "amount1": "0",
+              "source": "empty"
+            },
+            "after": {
+              "amount0": "0",
+              "amount1": "0",
+              "source": "empty"
+            }
+          },
+          "after": null
+        },
+        {
+          "market": "0xdc65a7a69e1d647b12e87de6c1c7a84db80c0703",
+          "scope": "block-boundary",
+          "actions": [
+            {
+              "name": "PoolSwap",
+              "address": "0xea422a5034458acf9796025e366b057617143307",
+              "logIndex": 24,
+              "market": "0xdc65a7a69E1d647b12E87de6C1C7a84Db80C0703",
+              "tokenIn": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "tokenOut": "0x60a3E35Cc302bFA44Cb288Bc5a4F316Fdb1adb42",
+              "amountIn": "5133111",
+              "minimumOut": "4744575",
+              "amountOut": "4767984"
+            },
+            {
+              "name": "PoolSynced",
+              "address": "0xea422a5034458acf9796025e366b057617143307",
+              "logIndex": 29,
+              "market": "0xdc65a7a69E1d647b12E87de6C1C7a84Db80C0703",
+              "action": "allocate",
+              "token0": "0x60a3E35Cc302bFA44Cb288Bc5a4F316Fdb1adb42",
+              "token1": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "sqrtPriceX96": "82202926641736783897611313075",
+              "paid0": "0",
+              "paid1": "0",
+              "amount0": "2203817",
+              "amount1": "5175643"
+            }
+          ],
+          "token0": "0x60a3E35Cc302bFA44Cb288Bc5a4F316Fdb1adb42",
+          "token1": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "before": {
+            "tick": 737,
+            "outsideSince": "0",
+            "waitSeconds": 60,
+            "ranges": [
+              {
+                "lower": 600,
+                "upper": 800
+              }
+            ]
+          },
+          "positionBalances": {
+            "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "symbol": "USDC",
+            "decimals": 6,
+            "before": {
+              "amount0": "19433",
+              "amount1": "42393",
+              "source": "block"
+            },
+            "after": {
+              "amount0": "2372414",
+              "amount1": "5175642",
+              "source": "block"
+            }
+          },
+          "after": {
+            "tick": 737,
+            "outsideSince": "0",
+            "waitSeconds": 60,
+            "ranges": [
+              {
+                "lower": 600,
+                "upper": 800
+              }
+            ]
+          }
+        },
+        {
+          "market": "0x138cb591c4a7d854d796e1906af8228d84cb7642",
+          "scope": "block-boundary",
+          "actions": [
+            {
+              "name": "PoolWorkDeferred",
+              "address": "0xea422a5034458acf9796025e366b057617143307",
+              "logIndex": 30,
+              "market": "0x138Cb591C4A7D854D796E1906af8228d84CB7642",
+              "operation": "deposit",
+              "guard": "outside-price-band",
+              "minimum": "0",
+              "observed": "0"
+            }
+          ],
+          "before": null,
+          "positionBalances": {
+            "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "symbol": "USDC",
+            "decimals": 6,
+            "before": {
+              "amount0": "0",
+              "amount1": "0",
+              "source": "empty"
+            },
+            "after": {
+              "amount0": "0",
+              "amount1": "0",
+              "source": "empty"
+            }
+          },
+          "after": null
+        }
+      ]
     },
     "valuation": {
       "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",

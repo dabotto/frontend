@@ -48,7 +48,158 @@
         "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "USDC",
         "0xb200000000000000000000397293cb8cda9a10c5": "SNDKc",
         "0xb2000000000000000000007b9fcbd005511acbd5": "SPCXc"
-      }
+      },
+      "poolMoves": [
+        {
+          "market": "0x2836e062a3fe75943a7f4a552e2365b98e414e75",
+          "scope": "block-boundary",
+          "actions": [
+            {
+              "name": "PoolSwap",
+              "address": "0xea422a5034458acf9796025e366b057617143307",
+              "logIndex": 56,
+              "market": "0x2836e062a3fe75943a7F4A552E2365b98E414E75",
+              "tokenIn": "0xb200000000000000000000397293Cb8cda9a10c5",
+              "tokenOut": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "amountIn": "5076",
+              "minimumOut": "33247",
+              "amountOut": "33291"
+            },
+            {
+              "name": "PoolSynced",
+              "address": "0xea422a5034458acf9796025e366b057617143307",
+              "logIndex": 61,
+              "market": "0x2836e062a3fe75943a7F4A552E2365b98E414E75",
+              "action": "rebalance",
+              "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "token1": "0xb200000000000000000000397293Cb8cda9a10c5",
+              "sqrtPriceX96": "30924523525259411624938176512",
+              "paid0": "0",
+              "paid1": "0",
+              "amount0": "31247",
+              "amount1": "5096"
+            }
+          ],
+          "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "token1": "0xb200000000000000000000397293Cb8cda9a10c5",
+          "before": {
+            "ranges": [
+              {
+                "lower": -19260,
+                "upper": -19060
+              }
+            ],
+            "valuation": {
+              "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              "blockNumber": "70927384",
+              "anchor": 0,
+              "anchorPrice": 1,
+              "ticks": {
+                "-19260": 686.1346507846821,
+                "-19060": 672.5489469127182
+              }
+            },
+            "tick": -18817,
+            "outsideSince": "1797356194",
+            "waitSeconds": 60
+          },
+          "after": {
+            "ranges": [
+              {
+                "lower": -18920,
+                "upper": -18720
+              }
+            ],
+            "valuation": {
+              "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              "blockNumber": "70927385",
+              "anchor": 0,
+              "anchorPrice": 1,
+              "ticks": {
+                "-18920": 663.1993291556273,
+                "-18720": 650.0677526003703
+              }
+            },
+            "tick": -18817,
+            "outsideSince": "0",
+            "waitSeconds": 60
+          },
+          "positionBalances": {
+            "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "symbol": "USDC",
+            "decimals": 6,
+            "before": {
+              "amount0": "125",
+              "amount1": "66766",
+              "source": "block"
+            },
+            "after": {
+              "amount0": "31246",
+              "amount1": "33442",
+              "source": "block"
+            }
+          }
+        },
+        {
+          "market": "0x880db7dda4407d99508574e680d067d1164b3cfe",
+          "scope": "block-boundary",
+          "actions": [
+            {
+              "name": "PoolSynced",
+              "address": "0xea422a5034458acf9796025e366b057617143307",
+              "logIndex": 66,
+              "market": "0x880dB7Dda4407D99508574E680d067D1164B3cFE",
+              "action": "harvest",
+              "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+              "token1": "0xb2000000000000000000007b9fcbd005511aCBd5",
+              "sqrtPriceX96": "64830615231384032886474670080",
+              "paid0": "39239",
+              "paid1": "21662",
+              "amount0": "0",
+              "amount1": "0"
+            }
+          ],
+          "token0": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+          "token1": "0xb2000000000000000000007b9fcbd005511aCBd5",
+          "before": {
+            "tick": -4012,
+            "outsideSince": "0",
+            "waitSeconds": 60,
+            "ranges": [
+              {
+                "lower": -4050,
+                "upper": -3850
+              }
+            ]
+          },
+          "positionBalances": {
+            "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "symbol": "USDC",
+            "decimals": 6,
+            "before": {
+              "amount0": "36003108",
+              "amount1": "8687133",
+              "source": "block"
+            },
+            "after": {
+              "amount0": "36019926",
+              "amount1": "8700999",
+              "source": "block"
+            }
+          },
+          "after": {
+            "tick": -4012,
+            "outsideSince": "0",
+            "waitSeconds": 60,
+            "ranges": [
+              {
+                "lower": -4050,
+                "upper": -3850
+              }
+            ]
+          }
+        }
+      ]
     },
     "valuation": {
       "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
