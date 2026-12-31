@@ -4,6 +4,181 @@
   "day": "2026-12-31",
   "transactions": [
     {
+      "hash": "0xb7baec880608b80f044137e8f064856b50992f579d6c2963f4299bbed6170cbc",
+      "runId": "self-hosted-2026-12-30T21:37:29.883Z",
+      "time": "2026-12-31T17:14:37.000Z",
+      "blockNumber": "77734510",
+      "blockHash": "0x1bf83473e0237f7fc7a0626c160641e78bb9d6adab50a0b442819c92f3ae946b",
+      "transactionIndex": 10,
+      "method": "x7",
+      "status": "confirmed",
+      "gasUsed": "5486848",
+      "feeWei": "35674891593217",
+      "detail": "transactions/b7/0xb7baec880608b80f044137e8f064856b50992f579d6c2963f4299bbed6170cbc.json",
+      "eventCount": 5,
+      "eventStatus": "available",
+      "poolChanges": 0,
+      "positionChanges": 1,
+      "inventoryChanges": 0,
+      "diagnostics": {
+        "markets": [
+          "0x532e0f46d1e528507fc9454d5847c231f23bddf6"
+        ],
+        "tokens": [
+          "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "0xb200000000000000000000d9192b6b456483c2e8"
+        ],
+        "events": {
+          "PoolTimerChanged": "1",
+          "PoolSwap": "1",
+          "PoolSynced": "1"
+        },
+        "fees": {
+          "0x532e0f46d1e528507fc9454d5847c231f23bddf6/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "40813",
+          "0x532e0f46d1e528507fc9454d5847c231f23bddf6/0xb200000000000000000000d9192b6b456483c2e8": "24728"
+        },
+        "marketReasons": {},
+        "rotations": {},
+        "deferred": {},
+        "seasonAccounts": {},
+        "poolMoves": [
+          {
+            "market": "0x532e0f46d1e528507fc9454d5847c231f23bddf6",
+            "token0": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+            "token1": "0xb200000000000000000000d9192b6b456483c2e8",
+            "factory": "0x9CB220581b91b0C83223012FE69688b92aD07a76",
+            "factoryName": "Aero Slipstream",
+            "symbol0": "USDC",
+            "symbol1": "AMZNc",
+            "decimals0": 6,
+            "decimals1": 8,
+            "scope": "transaction",
+            "before": {
+              "tick": -9864,
+              "outsideSince": "1798733612",
+              "waitSeconds": 3600,
+              "ranges": [
+                {
+                  "lower": -10070,
+                  "upper": -9910,
+                  "liquidity": "24986219779"
+                },
+                {
+                  "lower": -9980,
+                  "upper": -9900,
+                  "liquidity": "1723981076"
+                }
+              ]
+            },
+            "after": {
+              "tick": -9864,
+              "outsideSince": "0",
+              "waitSeconds": 3600,
+              "ranges": [
+                {
+                  "lower": -10070,
+                  "upper": -9670,
+                  "liquidity": "10003378362"
+                },
+                {
+                  "lower": -9860,
+                  "upper": -9660,
+                  "liquidity": "657012049"
+                }
+              ]
+            },
+            "actions": [
+              {
+                "name": "PoolTimerChanged",
+                "market": "0x532e0F46d1e528507FC9454d5847C231f23bDDf6",
+                "previousSince": "1798733612",
+                "outsideSince": "0"
+              },
+              {
+                "name": "PoolSwap",
+                "market": "0x532e0F46d1e528507FC9454d5847C231f23bDDf6",
+                "tokenIn": "0xb200000000000000000000d9192b6B456483C2E8",
+                "tokenOut": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+                "amountIn": "62762857",
+                "minimumOut": "167557816",
+                "amountOut": "168199497"
+              },
+              {
+                "name": "PoolSynced",
+                "market": "0x532e0F46d1e528507FC9454d5847C231f23bDDf6",
+                "action": "rebalance",
+                "paid0": "40813",
+                "paid1": "24728",
+                "amount0": "168285091",
+                "amount1": "62794502"
+              }
+            ],
+            "valuation": {
+              "anchor": 0,
+              "anchorPrice": 1,
+              "sqrtPriceX96": "48384960339570365880392632880",
+              "tokenPrices": [
+                1,
+                268.12566624868685
+              ],
+              "ticks": {
+                "-9864": 268.1431203907725,
+                "-10070": 273.72387405776936,
+                "-9910": 269.3793581006579,
+                "-9980": 271.2715338894183,
+                "-9900": 269.11012684196,
+                "-9670": 262.99153338604447,
+                "-9860": 268.0358899515663,
+                "-9660": 262.7286864401625
+              },
+              "actions": [
+                {},
+                {},
+                {
+                  "amount0": 168.285091,
+                  "amount1": 168.368176855045,
+                  "paid0": 0.040813,
+                  "paid1": 0.06630211474997529
+                }
+              ]
+            },
+            "positionBalances": {
+              "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              "symbol": "USDC",
+              "decimals": 6,
+              "before": {
+                "amount0": "0",
+                "amount1": "336498813",
+                "source": "receipt-tick"
+              },
+              "after": {
+                "amount0": "168818226",
+                "amount1": "167845980",
+                "source": "receipt-tick"
+              }
+            }
+          }
+        ],
+        "tokenSymbols": {
+          "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "USDC",
+          "0xb200000000000000000000d9192b6b456483c2e8": "AMZNc",
+          "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": "cbBTC",
+          "0xb20000000000000000000078ee7ce2fe4908108c": "NVDAc",
+          "0x4200000000000000000000000000000000000006": "WETH",
+          "0xb2000000000000000000008bc8786b856e61707c": "METAc",
+          "0xb2000000000000000000007b9fcbd005511acbd5": "SPCXc",
+          "0xb2000000000000000000002d0ba3164cc74f58b7": "GOOGLc",
+          "0xb20000000000000000000016e38fd364d271ba28": "ANTc",
+          "0xb200000000000000000000397293cb8cda9a10c5": "SNDKc"
+        }
+      },
+      "valuation": {
+        "currency": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "symbol": "USDC",
+        "ethPrice": 1583.754187
+      }
+    },
+    {
       "hash": "0x47b7968a92ca5fb4284fe393e6f453a28cbfc61448fde30abeb1e07fbb61c3bd",
       "runId": "self-hosted-2026-12-30T21:37:29.883Z",
       "time": "2026-12-31T16:48:09.000Z",
@@ -23273,23 +23448,25 @@
     }
   ],
   "totals": {
-    "transactions": 119,
-    "withDiagnostics": 119,
-    "gasUsed": "322245839",
-    "feeWei": "2223847118376450",
+    "transactions": 120,
+    "withDiagnostics": 120,
+    "gasUsed": "327732687",
+    "feeWei": "2259522009969667",
     "reverted": 0,
     "events": {
-      "PoolTimerChanged": "75",
+      "PoolTimerChanged": "76",
+      "PoolSwap": "35",
+      "PoolSynced": "102",
       "FeesConverted": "42",
       "SeasonStarted": "16",
       "SeasonAccountsSynced": "16",
-      "PoolSwap": "34",
-      "PoolSynced": "101",
       "InventoryBalanceChanged": "20",
       "PoolWorkPending": "7",
       "RewardClaimed": "1"
     },
     "fees": {
+      "0x532e0f46d1e528507fc9454d5847c231f23bddf6/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "204823",
+      "0x532e0f46d1e528507fc9454d5847c231f23bddf6/0xb200000000000000000000d9192b6b456483c2e8": "155658",
       "0x880db7dda4407d99508574e680d067d1164b3cfe/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "371931",
       "0x880db7dda4407d99508574e680d067d1164b3cfe/0xb2000000000000000000007b9fcbd005511acbd5": "275219",
       "0x42609aa1e58c5dd7e5a012dc74118fff975f0eac/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "489898",
@@ -23308,8 +23485,6 @@
       "0x2836e062a3fe75943a7f4a552e2365b98e414e75/0xb200000000000000000000397293cb8cda9a10c5": "193166",
       "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "928667",
       "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec/0xb20000000000000000000078ee7ce2fe4908108c": "504350",
-      "0x532e0f46d1e528507fc9454d5847c231f23bddf6/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "164010",
-      "0x532e0f46d1e528507fc9454d5847c231f23bddf6/0xb200000000000000000000d9192b6b456483c2e8": "130930",
       "0x599c4225fe90214795a0be228d20d7680f8ced15/0x833589fcd6edb6e08f4c7c32d4f71b54bda02913": "791505",
       "0x599c4225fe90214795a0be228d20d7680f8ced15/0xb20000000000000000000016e38fd364d271ba28": "762815"
     },
